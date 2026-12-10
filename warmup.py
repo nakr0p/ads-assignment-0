@@ -39,12 +39,3 @@ class BankAccount:
         # TODO (Commit 3): Return balance
         return self.balance
 
-A = BankAccount("Soda", 100.0)
-print(A.deposit(50.0))
-print(A.get_balance())
-print(A.deposit(0))
-print(A.get_balance())
-print(A.withdraw(40.0))
-print(A.get_balance())
-print(A.withdraw(1000.0))
-print(A.get_balance())
